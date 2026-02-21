@@ -119,10 +119,10 @@ do {
 } while ( b = Number (prompt("ingrese un numero de 1 a 100 si lo adivinas ganaste si no sigue jugando ")));*/
 
 
- a = 0
+ /*a = 0
 let a = Number(prompt("ingrese cuantos numeros desean ingresar"))
 for (let b = 0; b == a ; b++) {
     const element = array[index];
     
-}
+}*/
 
