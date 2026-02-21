@@ -92,7 +92,37 @@ p= (2*Math.PI)*r
 a= (p*r)/2
 alert("su resultado es"+a)*/
 
-let area= 0, resultado=0 
+/*let area= 0, resultado=0 
 area = Number(prompt("un lado del cuadrado"))
 resultado= Math.pow (resultado,2)
-alert("su resultado es"+ resultado)
+alert("su resultado es"+ resultado)*/
+
+/*Imprimir “Hola mundo” 500 veces
+for (let index = 0; index < 500; index++) {
+    console.log ("hola mundo")
+    
+}*/
+/*b= 0
+a = Math.floor(Math.random() * (100 - 1)) + 1;
+console.log(a)
+do {
+    if (b == a ) {
+        alert("felicitaciones encontraste el numero")
+    } else {
+        if (b<a) {
+             alert("el numero es mayor")
+        } else {
+            alert("el numero es menor")
+        }
+    }
+    
+} while ( b = Number (prompt("ingrese un numero de 1 a 100 si lo adivinas ganaste si no sigue jugando ")));*/
+
+
+ a = 0
+let a = Number(prompt("ingrese cuantos numeros desean ingresar"))
+for (let b = 0; b == a ; b++) {
+    const element = array[index];
+    
+}
+
